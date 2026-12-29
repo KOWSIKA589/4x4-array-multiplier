@@ -1,11 +1,11 @@
 // DSCH 2.6c
 // 12/29/2026 1:16:34 PM
-// C:\Users\Kali\Downloads\microwind\Software DSCH 2.6c\Mul44.sch
 
 module Mul44( Ai0,Ai1,Ai2,Ai3,Bi0,Bi1,Bi2,Bi3,
  display17,display16,display15,display14,display13,display12,display11,display10);
  input Ai0,Ai1,Ai2,Ai3,Bi0,Bi1,Bi2,Bi3;
  output display17,display16,display15,display14,display13,display12,display11,display10;
+ supply0 vss;
  wire w41,w42,w43,w44,w45,w46,w47,w48;
  wire w49,w50,w51,w52,w53,w54,w55,w56;
  wire w57,w58,w59,w60,w61,w62,w63,w64;
