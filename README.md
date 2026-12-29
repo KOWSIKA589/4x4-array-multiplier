@@ -1,10 +1,10 @@
 # 4 × 4-Bit Array Multiplier
 
-A 4-bit by 4-bit unsigned multiplier with an 8-bit product, designed in DSCH as a VLSI Design Laboratory experiment.
+A 4-bit by 4-bit unsigned multiplier with an 8-bit product, simulated and studied in DSCH as a VLSI Design Laboratory experiment.
 
-![Simulation](images/Simulation_result.gif)
+![Simulation](Simulation_result.gif)
 
-## Design
+## Circuit
 The circuit is a 4 × 4 array of 16 identical cells. Each cell uses an AND gate to form one partial product and a full adder to add it to the incoming sum and carry.
 
 Total: 112 gates (16 AND, 32 XOR, 64 NAND).
@@ -17,7 +17,7 @@ Total: 112 gates (16 AND, 32 XOR, 64 NAND).
 
 ## Tools
 - DSCH 2.6c: schematic, logic simulation and Verilog export
-- Microwind 2.6a: layout and timing simulation
+- Microwind 2.6a: layout view and timing simulation
 
 ## Files
 | File | Description |
@@ -25,7 +25,10 @@ Total: 112 gates (16 AND, 32 XOR, 64 NAND).
 | `Multiplier_sch.sch` | DSCH schematic |
 | `Mul44.v` | Verilog netlist exported from DSCH |
 | `Mul44.MSK` | Microwind layout |
-| `images/` | Simulation GIF and waveform |
+| `Simulation_result.gif`, `waveform.jpg` | Simulation recording and waveform |
+
+## Waveform
+![Waveform](waveform.jpg)
 
 In this run, Ai2, Ai3, Bi2 and Bi3 are held at 0, so both inputs range from 0 to 3.
 
