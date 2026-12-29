@@ -27,9 +27,6 @@ Total: 112 gates (16 AND, 32 XOR, 64 NAND).
 | `Mul44.MSK` | Microwind layout |
 | `images/` | Simulation GIF and waveform |
 
-## Waveform
-![Waveform](images/waveform.jpg)
-
 In this run, Ai2, Ai3, Bi2 and Bi3 are held at 0, so both inputs range from 0 to 3.
 
 | Time (ns) | A | B | Product |
